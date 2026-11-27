@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+
+# generated (large): renders, caches, decoded frames, stills
+work/
+output/
+
+# stock video clips (up to 220 MB each). Re-download with: node scripts/fetch-clips.mjs
+assets/clips/*.mp4
+
+# local editor / OS files
+.DS_Store
+Thumbs.db
+*.log
+
+# never commit secrets
+.env
+.env.*
+*.key
