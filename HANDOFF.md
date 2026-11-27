@@ -100,7 +100,7 @@ A full 45–60 s render takes about 5–10 min. `cinematic: true` costs about 12
 - **Phone UI (real captures):** `phoneWeb`, `phoneMaps`, `phoneWA` (`stepKicker`)
 - **Story:** `dialogue`, `filmOpen`, `album` (gold photo frames)
 - **Brand cards:** `decoTitle` (Art Deco opener), `ysIntro`/`ysBrand`/`ysEnd` (Younus & Sons)
-- **Data and quiz:** `receipt` (bill format), `mythFact` (MYTH→FACT flip card; `vo: [myth, fact]`, `splitAt: 1`), `fbLike`, `room`, `versus`, `coinTap`, `spare`, and more
+- **Data and quiz:** `receipt` (bill format), `chat` (family chat; `msgs`), `mythFact` (MYTH→FACT flip card; `vo: [myth, fact]`, `splitAt: 1`), `fbLike`, `room`, `versus`, `coinTap`, `spare`, and more
 
 Common scene fields:
 - `vo`: a line id, or an array for dialogue
@@ -112,11 +112,12 @@ Common scene fields:
 - `problem: {n,title,kicker,total,stamp}`
 - `sfx: [{type, at, amp}]`
 - `mus`: music level
+- `stopwatch: {n, total, from, to}`: 60-second timer overlay
 - `bug: false`: hides the brand bug
 
 ### Transitions (`in:`)
 
-`zoom, whip, flash, fade, slide, deco (Art Deco doors), iris (circle), blinds, cut`
+`zoom, whip, flash, fade, slide, deco (Art Deco doors), iris (circle), blinds, spin, burn, cut`
 
 ### Reel fields
 
@@ -154,6 +155,8 @@ The user's standing brief: *"search Google for today's Karachi topic, new topic,
    | R12 | Paani ki kami | "3 nishaniyan" + diagrams | Uzma | Slide/whip |
    | R13 | Mehngai | Receipt/bill | Gul | Iris |
    | R14 | Myth vs Fact | Flip cards, 2 voices | Asad + Salman | Blinds |
+| R15 | Saturday ghar check | 60-second stopwatch, 5 checks | Salman (young host, fast) | Spin |
+| R16 | Sunday ki safai | Family chat on a phone | Uzma (Ammi) + Gul (Sana) | Burn |
 
 3. **Footage:** Pexels only.
    - Videos: `https://www.pexels.com/download/video/<id>/`

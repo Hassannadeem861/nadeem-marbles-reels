@@ -769,5 +769,56 @@ const reelMyth = {
   ],
 };
 
-export const reels = { "30s": reel30, "60s": reel60, "60s-Friday": reelFriday, "60s-Saturday": reelSaturday, "60s-Sunday": reelSunday, "60s-Tuesday": reelTuesday, "W1-R1-SikkaTest": reelW1R1, "W1-R2-AadhaPurana-DEMO": reelW1R2, "W1-R3-3Dushman": reelW1R3, "W1-R4-3Sawal": reelW1R4, "W1-R5-GharKaTour": reelTour, "R6-KitchenKaDaagh": reelKitchen, "R7-EentSeMarbleTak": reelJourney, "YounusSons-60s": reelYounus, "R8-ShaadiSeasonFarsh": reelShaadi, "R9-ModernFinishing2026": reelModern, "R10-ChaiPeCharcha": reelStory, "R11-ConstructionSeason": reelSeason, "R12-PaaniKiKami": reelPaani, "R13-MehngaiMeinGhar": reelMehngai, "R14-MythVsFact": reelMyth };
+const HOST = { voice: SALMAN, rate: "+12%", pitch: "+6%" };
+const AMMI2 = { voice: UZMA, rate: "-4%", pitch: "-10%", who: "AMMI" };
+const SANA = { voice: GUL, rate: "+6%", pitch: "+4%", who: "SANA" };
+Object.assign(lines, {
+  st1: { ...HOST, ur: "آج چھٹی ہے، اور موسم خشک۔ صرف ساٹھ سیکنڈ میں، گھر کا چیک اپ!", ro: "Aaj chutti hai, aur mausam khushk. Sirf saath second mein, ghar ka check up!" },
+  st2: { ...HOST, ur: "چیک ایک: سکہ مار کر سنیں۔ کھوکھلی آواز، مطلب ٹائل کے نیچے مسالا نہیں۔", ro: "Check ek: sikka maar kar sunein. Khokhli awaaz, matlab tile ke neeche masala nahi." },
+  st3: { ...HOST, ur: "چیک دو: ٹائلز کے جوڑ۔ کالے یا ٹوٹے ہوں، تو پانی اندر جاتا ہے۔", ro: "Check do: tiles ke jor. Kaale ya toote hon, to paani andar jata hai." },
+  st4: { ...HOST, ur: "چیک تین: دیوار پر بال جیسی باریک دراڑ عام ہے۔ لیکن چوڑی یا بڑھتی دراڑ ہو، تو انجینئر کو دکھائیں۔", ro: "Check teen: deewar par baal jaisi bareek daraar aam hai. Lekin chauri ya barhti daraar ho, to engineer ko dikhayein." },
+  st5: { ...HOST, ur: "چیک چار: باتھ روم میں ایک بالٹی پانی ڈالیں۔ پانی نالی تک نہ جائے، تو ڈھلان غلط۔", ro: "Check chaar: bathroom mein ek balti paani daalein. Paani naali tak na jaye, to dhalan ghalat." },
+  st6: { ...HOST, ur: "چیک پانچ: ماربل پر روشنی کا عکس دیکھیں۔ دھندلا ہو، تو پالش کا وقت۔", ro: "Check paanch: marble par roshni ka aks dekhein. Dhundla ho, to polish ka waqt." },
+  st7: { ...HOST, ur: "ندیم ماربلز۔ ٹائلز، ماربل، چُنائی اور پلستر، پورے کراچی میں۔", ro: "Nadeem Marbles. Tiles, marble, chonai aur plaster, poore Karachi mein." },
+  st8: { ...HOST, ur: "کوئی چیک فیل ہوا؟ تصویر واٹس ایپ کریں۔", ro: "Koi check fail hua? Tasveer WhatsApp karein." },
+  sn1: { ...SANA, ur: "امی، آج اتوار ہے، صفائی کا دن! ماربل پر وہ تیز والا کلینر لگا دوں؟", ro: "Ammi, aaj Itwaar hai, safai ka din! Marble par woh tez wala cleaner laga doon?" },
+  sn2: { ...AMMI2, ur: "نہیں بیٹا! تیزابی کلینر اور سرکہ، ماربل کی چمک کھا جاتے ہیں۔", ro: "Nahi beta! Tezaabi cleaner aur sirka, marble ki chamak kha jate hain." },
+  sn3: { ...AMMI2, ur: "ماربل کے لیے ہلکا، نیوٹرل کلینر، اور نرم کپڑا۔", ro: "Marble ke liye halka, neutral cleaner, aur naram kapra." },
+  sn4: { ...SANA, ur: "اور نئے گھر کی ٹائلز پر سیمنٹ کے سفید دھبے؟", ro: "Aur naye ghar ki tiles par cement ke safed dhabbe?" },
+  sn5: { ...AMMI2, ur: "وہ ٹائلز کے لیے الگ کلینر آتا ہے۔ لیکن ماربل پر تیزاب بالکل نہیں۔", ro: "Woh tiles ke liye alag cleaner aata hai. Lekin marble par tezaab bilkul nahi." },
+  sn6: { ...AMMI2, ur: "پوچا نچوڑ کر لگاؤ۔ زیادہ پانی جوڑوں میں جاتا ہے۔", ro: "Pocha nichod kar lagao. Zyada paani joron mein jata hai." },
+  sn7: { ...SANA, ur: "اور ہفتے میں ایک دفعہ؟", ro: "Aur hafte mein ek dafa?" },
+  sn8: { ...AMMI2, ur: "جوڑ چیک کرو۔ کالے ہوں تو صاف کرو، ٹوٹے ہوں تو بھرواؤ۔", ro: "Jor check karo. Kaale hon to saaf karo, toote hon to bharwao." },
+  sn9: { voice: UZMA, rate: "-4%", pitch: "-10%", ur: "ندیم ماربلز۔ ماربل کی پالش، اور ٹائلز کے جوڑ، دوبارہ نئے جیسے۔", ro: "Nadeem Marbles. Marble ki polish, aur tiles ke jor, dobara naye jaise." },
+  sn10: { ...SANA, ur: "اپنے فرش کی تصویر، واٹس ایپ کریں!", ro: "Apne farsh ki tasveer, WhatsApp karein!" },
+});
+const reelSaturday2 = {
+  id: "R15-SaturdayGharCheck", total: 51, voice: SALMAN, rate: "+12%", bpm: 118, seed: 151, cinematic: true, progressBar: false, demoTag: "STOCK FOOTAGE · AI VOICE",
+  scenes: [
+    { type: "clip", vo: "st1", clip: "assets/clips/inspect-8293314.mp4", speed: 0.9, min: 3.6, lead: 0.3, tail: 0.15, bug: false, mus: 0, text: { kicker: "SATURDAY  ·  SIRF 60 SECOND", title: ["GHAR CHECK"], y: 250, size: 130 } },
+    { type: "coinTap", vo: "st2", min: 4.6, tail: 0.15, in: "spin", variant: "tap", mus: 1, bug: false, stopwatch: { n: 1, total: 5, from: 0, to: 12 } },
+    { type: "photo", vo: "st3", min: 4, tail: 0.15, in: "spin", photo: P("white-tiles-grout-lines"), zoom: [1.25, 1.05], focus: [0.5, 0.5], bug: false, stopwatch: { n: 2, total: 5, from: 12, to: 24 }, checks: ["KAALE JOR", "TOOTE JOR"], checksAt: 1.2, text: { kicker: "TILES", title: ["JOR"], y: 360, size: 130 } },
+    { type: "clip", vo: "st4", clip: "assets/clips/touchwall-7592534.mp4", speed: 0.8, min: 5, tail: 0.15, in: "spin", bug: false, stopwatch: { n: 3, total: 5, from: 24, to: 36 }, checks: ["BAREEK: AAM", "CHAURI: ENGINEER"], checksAt: 2.4, text: { kicker: "PLASTER", title: ["DARAAR"], y: 360, size: 130 } },
+    { type: "photo", vo: "st5", min: 4.4, tail: 0.15, in: "spin", photo: P("bathroom-marble-shower"), zoom: [1.15, 1.0], focus: [0.5, 0.6], bug: false, stopwatch: { n: 4, total: 5, from: 36, to: 48 }, checks: ["EK BALTI PAANI", "NAALI TAK?"], checksAt: 1.6, text: { kicker: "BATHROOM", title: ["DHALAN"], y: 360, size: 130 } },
+    { type: "clip", vo: "st6", clip: "assets/clips/mop2-6195524.mp4", speed: 0.7, min: 4.4, tail: 0.15, in: "spin", mus: 2, bug: false, stopwatch: { n: 5, total: 5, from: 48, to: 60 }, checks: ["AKS SAAF?", "DHUNDLA = POLISH"], checksAt: 1.8, text: { kicker: "FARSH", title: ["MARBLE"], y: 360, size: 130 } },
+    { type: "founder", vo: "st7", min: 4.4, tail: 0.15, in: "zoom", photo: FOUNDER, extended: true },
+    { type: "whatsapp", vo: "st8", min: 3, tail: 0.15, in: "spin", photo: P("phone-mockup") },
+    { type: "logo", vo: "tu15", fill: true, min: 2.4, in: "spin", lead: 0.4, bug: false, captions: false, endTag: "SATURDAY  ·  GHAR CHECK" },
+  ],
+};
+const reelSunday2 = {
+  id: "R16-SundayKiSafai", total: 47, voice: UZMA, rate: "+0%", bpm: 84, key: "major", seed: 166, cinematic: true, letterbox: true, demoTag: "STOCK FOOTAGE · AI VOICES",
+  scenes: [
+    { type: "chat", vo: ["sn1", "sn2"], min: 6, lead: 0.5, tail: 0.3, bug: false, mus: 0, chatTitle: "Ghar Wale", msgs: [{ from: "beti", text: "Ammi, aaj Itwaar hai! Marble par woh tez wala cleaner laga doon?" }, { from: "ammi", text: "Nahi beta! Tezaabi cleaner aur sirka marble ki chamak kha jate hain." }] },
+    { type: "clip", vo: "sn3", clip: "assets/clips/wipe-4473820.mp4", speed: 0.8, min: 4, tail: 0.15, in: "burn", mus: 1, bug: false, text: { kicker: "MARBLE KI SAFAI", title: ["NEUTRAL CLEANER"], y: 250, size: 108 }, checks: ["HALKA CLEANER", "NARAM KAPRA"], checksAt: 1.4 },
+    { type: "chat", vo: ["sn4", "sn5"], min: 6, tail: 0.3, in: "burn", bug: false, msgs: [{ from: "beti", text: "Aur naye ghar ki tiles par cement ke safed dhabbe?" }, { from: "ammi", text: "Tiles ke liye alag cleaner aata hai. Lekin marble par tezaab bilkul nahi." }] },
+    { type: "clip", vo: "sn6", clip: "assets/clips/mop-9462889.mp4", speed: 0.8, min: 3.6, tail: 0.15, in: "burn", bug: false, text: { kicker: "POCHA", title: ["NICHOD KAR"], y: 250, size: 120 }, checks: ["ZYADA PAANI = JOR KHARAB"], checksAt: 1.2 },
+    { type: "chat", vo: ["sn7", "sn8"], min: 5.4, tail: 0.3, in: "burn", mus: 2, bug: false, msgs: [{ from: "beti", text: "Aur hafte mein ek dafa?" }, { from: "ammi", text: "Jor check karo. Kaale hon to saaf karo, toote hon to bharwao." }] },
+    { type: "album", vo: "sn9", min: 5, tail: 0.15, in: "burn", photo: "assets/story/imagine/kf-founder-office.jpg", from: "bottom", tilt: -2, focus: [0.3, 0.25], zoom: [1.05, 1.12], bug: false, name: "NADEEM MARBLES", role: "POLISH  ·  TILES  ·  JOR", text: { kicker: "SUNDAY KI SAFAI KE BAAD", title: ["NAYE JAISA"], y: 200, size: 104 } },
+    { type: "whatsapp", vo: "sn10", min: 3, tail: 0.15, in: "burn", photo: P("phone-mockup") },
+    { type: "logo", vo: "tu15", fill: true, min: 2.4, in: "burn", lead: 0.4, bug: false, captions: false, endTag: "SUNDAY KI SAFAI  ·  NADEEM MARBLES" },
+  ],
+};
+
+export const reels = { "30s": reel30, "60s": reel60, "60s-Friday": reelFriday, "60s-Saturday": reelSaturday, "60s-Sunday": reelSunday, "60s-Tuesday": reelTuesday, "W1-R1-SikkaTest": reelW1R1, "W1-R2-AadhaPurana-DEMO": reelW1R2, "W1-R3-3Dushman": reelW1R3, "W1-R4-3Sawal": reelW1R4, "W1-R5-GharKaTour": reelTour, "R6-KitchenKaDaagh": reelKitchen, "R7-EentSeMarbleTak": reelJourney, "YounusSons-60s": reelYounus, "R8-ShaadiSeasonFarsh": reelShaadi, "R9-ModernFinishing2026": reelModern, "R10-ChaiPeCharcha": reelStory, "R11-ConstructionSeason": reelSeason, "R12-PaaniKiKami": reelPaani, "R13-MehngaiMeinGhar": reelMehngai, "R14-MythVsFact": reelMyth, "R15-SaturdayGharCheck": reelSaturday2, "R16-SundayKiSafai": reelSunday2 };
 export const voLines = lines;

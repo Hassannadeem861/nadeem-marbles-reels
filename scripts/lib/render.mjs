@@ -6,6 +6,7 @@ import { decoComposite } from "./scenes-deco.mjs";
 import { cinemaPass } from "./cinema.mjs";
 import { irisComposite } from "./scenes-receipt.mjs";
 import { blindsComposite } from "./scenes-myth.mjs";
+import { spinComposite, burnComposite, stopwatchOverlay } from "./scenes-weekend2.mjs";
 import { W, H, FPS, canvas, clamp, ease, prog, initOverlays, drawDust, finishFrame, drawBug, drawCaption } from "./gfx.mjs";
 import { SCENES } from "./scenes.mjs";
 import { problemOverlay } from "./scenes-friday.mjs";
@@ -36,6 +37,7 @@ function drawScene(g, sc, T) {
   }
   if (sc.problem) problemOverlay(g, T - sc.start, sc);
   if (sc.checks) checksOverlay(g, T - sc.start, sc);
+  if (sc.stopwatch) stopwatchOverlay(g, T - sc.start, sc);
   if (sc.trend) trendOverlay(g, T - sc.start, sc);
   if (sc.anim && sc.type !== "room") { g.save(); ANIMS[sc.anim](g, T - sc.start, sc.animAt[0], sc.animAt[1]); g.restore(); }
   g.restore();
@@ -70,6 +72,10 @@ function composite(g, type, k, A, B) {
     }
     g.fillStyle = `rgba(255,246,224,${0.35 * (1 - Math.abs(k - 0.5) * 2) ** 2})`;
     g.fillRect(0, 0, W, H);
+  } else if (type === "spin") {
+    spinComposite(g, k, A, B);
+  } else if (type === "burn") {
+    burnComposite(g, k, A, B);
   } else if (type === "blinds") {
     blindsComposite(g, k, A, B);
   } else if (type === "iris") {

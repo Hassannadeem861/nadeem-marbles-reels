@@ -2,7 +2,7 @@
 const GAP = 0.2; // pause between lines of a dialogue
 const lineIds = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]);
 const voTotal = (v, vo) => lineIds(v).reduce((s, id, i) => s + vo[id].dur + (i ? GAP : 0), 0);
-export const TRANSITION = { zoom: 0.5, whip: 0.42, flash: 0.32, fade: 0.6, slide: 0.45, deco: 0.8, iris: 0.7, blinds: 0.6, cut: 0 };
+export const TRANSITION = { zoom: 0.5, whip: 0.42, flash: 0.32, fade: 0.6, slide: 0.45, deco: 0.8, iris: 0.7, blinds: 0.6, spin: 0.55, burn: 0.8, cut: 0 };
 
 export function buildTimeline(reel, vo) {
   // Group scenes: a scene with `vo` opens a group; following `cont` scenes join it.

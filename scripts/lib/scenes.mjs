@@ -16,6 +16,7 @@ import { DECO_SCENES, decoSfx } from "./scenes-deco.mjs";
 import { CLIP_SCENES } from "./scenes-clip.mjs";
 import { RECEIPT_SCENES, receiptSfx } from "./scenes-receipt.mjs";
 import { MYTH_SCENES, mythSfx } from "./scenes-myth.mjs";
+import { WEEKEND2_SCENES, weekend2Sfx } from "./scenes-weekend2.mjs";
 
 const camP = (t, sc) => ease.inOutSine(clamp(t / sc.dur));
 const zmaxOf = (sc, d = 1.15) => Math.max(...(sc.zoom ?? [1, d]), 1.0001);
@@ -737,11 +738,11 @@ const logo = {
   },
 };
 
-export const SCENES = { photo, crack, polish, founder, counter, blueprint, swatches, map, website, whatsapp, logo, ...FRIDAY_SCENES, ...WEEKEND_SCENES, ...TUESDAY_SCENES, ...MVT_SCENES, ...WEEK1_SCENES, ...YOUNUS_SCENES, ...ALBUM_SCENES, ...DECO_SCENES, ...CLIP_SCENES, ...RECEIPT_SCENES, ...MYTH_SCENES };
+export const SCENES = { photo, crack, polish, founder, counter, blueprint, swatches, map, website, whatsapp, logo, ...FRIDAY_SCENES, ...WEEKEND_SCENES, ...TUESDAY_SCENES, ...MVT_SCENES, ...WEEK1_SCENES, ...YOUNUS_SCENES, ...ALBUM_SCENES, ...DECO_SCENES, ...CLIP_SCENES, ...RECEIPT_SCENES, ...MYTH_SCENES, ...WEEKEND2_SCENES };
 
 // Scene-specific sound design events (absolute times).
 export function sceneSfx(sc) {
-  const s = sc.start, d = sc.dur, ev = [...fridaySfx(sc), ...weekendSfx(sc), ...tuesdaySfx(sc), ...mvtSfx(sc), ...week1Sfx(sc), ...younusSfx(sc), ...albumSfx(sc), ...decoSfx(sc), ...receiptSfx(sc), ...mythSfx(sc), ...(sc.sfx || []).map((e) => ({ ...e, at: s + e.at }))];
+  const s = sc.start, d = sc.dur, ev = [...fridaySfx(sc), ...weekendSfx(sc), ...tuesdaySfx(sc), ...mvtSfx(sc), ...week1Sfx(sc), ...younusSfx(sc), ...albumSfx(sc), ...decoSfx(sc), ...receiptSfx(sc), ...mythSfx(sc), ...weekend2Sfx(sc), ...(sc.sfx || []).map((e) => ({ ...e, at: s + e.at }))];
   if (sc.tr === "zoom" || sc.tr === "whip" || sc.tr === "slide") ev.push({ type: "whoosh", at: s - 0.32, dur: 0.62, amp: sc.tr === "whip" ? 0.8 : 1 });
   if (sc.tr === "flash") ev.push({ type: "hit", at: s - 0.02, amp: 0.7 });
   if (sc.tr === "fade") ev.push({ type: "whoosh", at: s - 0.4, dur: 0.9, amp: 0.4 });

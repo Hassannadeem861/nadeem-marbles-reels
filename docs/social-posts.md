@@ -605,3 +605,15 @@ Nadeem Marbles
 - Interests: Home improvement, Construction, Interior design, Real estate, Home ownership
 - Budget: Rs 700–1,000 roz, 3–5 din. Jo version zyada WhatsApp laye, us par budget badhayein.
 - Ad ki pehli line: "Ghar ki construction ka kharcha kam kaise karein?"
+
+---
+
+## Saturday Ghar Check (R15) and Sunday Ki Safai (R16)
+
+- Saturday share page: https://claude.ai/artifact/YTf1yR3wyHb28TotckBW6y
+- Sunday share page: https://claude.ai/artifact/UvpzK3dPqTS1NKzMi7Cqrk
+- Facebook posts: on each share page (Copy post). Links (website, Maps) go in the first comment.
+
+### WhatsApp Status
+Saturday: `⏱️ Aaj chutti hai? 60 second mein ghar ka check-up: sikka test, jor, daraar, dhalan, marble. Video dekhein 👍`
+Sunday: `🧽 Marble par tez cleaner? Ruk jaiye! Ammi ki safai tips video mein 😄`

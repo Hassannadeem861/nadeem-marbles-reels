@@ -16,6 +16,5 @@ Thumbs.db
 *.log
 
 # never commit secrets
-.env
-.env.*
 *.key
+config.bat
