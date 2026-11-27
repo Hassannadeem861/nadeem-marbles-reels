@@ -1,12 +1,14 @@
-# dependencies
+# dependencies (reinstall with: npm install)
 node_modules/
 
-# generated (large): renders, caches, decoded frames, stills
+# render caches: decoded frames, voice cache, stills (~32 GB, rebuilt automatically by produce.mjs)
 work/
-output/
 
-# stock video clips (up to 220 MB each). Re-download with: node scripts/fetch-clips.mjs
-assets/clips/*.mp4
+# local high-bitrate masters; the repo keeps compressed copies under GitHub's 100 MB file limit
+*-master.mp4
+
+# unused stock clip over GitHub's 100 MB limit
+assets/clips/tanker-27918396.mp4
 
 # local editor / OS files
 .DS_Store

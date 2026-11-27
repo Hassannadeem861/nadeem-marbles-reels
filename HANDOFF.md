@@ -65,7 +65,7 @@ The user (the founder's son, the business owner's side) writes in Roman Urdu. Re
 
 ```bash
 npm install                      # Node 20+; ffmpeg/ffprobe come from npm (ffmpeg-static, ffprobe-static)
-node scripts/fetch-clips.mjs     # downloads the Pexels clips (not in git, ~1 GB)
+node scripts/fetch-clips.mjs     # only needed if assets/clips is missing a clip (the clips are in git)
 node scripts/produce.mjs R14-MythVsFact --stills   # quick check: one still per scene -> work/<id>/stills
 node scripts/produce.mjs R14-MythVsFact            # full render -> output/ + output/whatsapp/
 ```
@@ -194,6 +194,7 @@ Characters that really move (lip-sync, gestures) need one of these paid tools. P
 
 | File | What it holds |
 |---|---|
+| `output/` | Finished reels (`Nadeem-Marbles-<id>-Reel.mp4`), WhatsApp copies (`output/whatsapp/`, under 16 MB), Roman Urdu captions (`.srt`), dialogue WAVs (`output/story-audio/`), older versions (`output/old-v1/`). Files over 100 MB are stored as compressed copies. |
 | `docs/social-posts.md` | Every post, comment, status and WhatsApp text, per reel |
 | `docs/reel-series-02.md` | Strategy and older packages |
 | `docs/cinematic-story-reel.md` | The story-reel screenplay and rules |
